@@ -123,5 +123,5 @@ Les contributions sont les bienvenues ! N'hésitez pas à :
 
 ---
 
-**Projet réalisé par Abdourahamane LY — Chimiste Environnemental & Data Scientist engagé pour la planète 🌱**
+**Projet réalisé par Abdourahamane LY.**
 
